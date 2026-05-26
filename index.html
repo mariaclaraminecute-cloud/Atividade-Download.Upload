@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Download e Upload</title>
+    <link rel="stylesheet" href="css.css">
+</head>
+<body>
+  
+    <header>
+
+    </header>
+    <main>
+        <h1> Envio de Currículo </h1>
+        <h2>Draft Lab</h2>
+    <div class="container">
+        <p>Nome</p>
+        <input type="text" placeholder="Nome">
+        <p>Email</p>
+        <input type="email" placeholder="email@email.com">
+        <p>Telefone para contato</p>
+        <input type="text" placeholder="12999999999">
+        <br>
+        
+        <input type="file" id="arquivoInput" name="arquivo" required>
+        <br>
+        <button id="btnUpload" onclick="enviarCurriculo()">Enviar Currículo</button>
+        
+        <p id="status"></p>
+
+        <p id="dados"></p>
+
+        <a id="download" href="comprovante.pdf" download style="display: none;">Baixar Comprovante</a>
+    </div>
+    </main>
+    <footer>
+        © 2026 Draft Lab. Todos os direitos reservados. 
+    </footer>
+    <script src="js.js"></script>
+</body>
+</html>

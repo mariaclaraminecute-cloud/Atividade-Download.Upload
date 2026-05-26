@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght,XOPQ,XTRA,YOPQ,YTDE,YTFI,YTLC,YTUC@8..144,100..1000,96,468,79,-203,738,514,712&display=swap');
+
+body {
+    align-items: center;
+    text-align: center;
+     background-image:linear-gradient(rgba(0, 0, 0, 0.5), rgba(80, 64, 161, 0.5)), 
+                 url('https://ricco.com.br/wp-content/uploads/2023/05/tamanho-ideal-do-escritorio.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; 
+    font-family: 'Roboto Flex', sans-serif;
+    
+}
+
+h1 {
+    color: azure;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    text-align: center;
+    padding-bottom: 0;
+}
+
+.container {
+    width: 100%;
+    height: auto;
+    max-width: 300px;
+    max-height: 500px;
+    padding: 20px;
+    border: 2px solid #515b92;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    margin: 0 auto;
+    flex-direction: column;
+    background-color: rgb(106, 120, 175) !important;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.633);;
+}
+
+.container p {
+    width: 306px; 
+    text-align: left;
+    margin-bottom: 1px; 
+    font-weight: bold;
+    color: azure;
+}
+
+input {
+    width: 100%;
+    margin: 1px 0;
+    border-radius: 5px;
+    padding: 0.3rem;
+    border: none;
+}
+
+label{
+    color: #515b92;
+    font-weight: 600;
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+    padding: 8px;
+    font-size: 14px;
+    border: none;
+    cursor: pointer;
+      transition: background-color 0.3s ease, color 0.3s ease; 
+    
+}
+
+#btnUpload{
+    color: #515b92;
+    font-weight: 600;
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+    padding: 8px;
+    border: none;
+    cursor: pointer;
+      transition: background-color 0.3s ease, color 0.3s ease; 
+}
+
+h2 {
+    color: azure;
+    padding: 0;
+    margin-top: -25px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+#arquivoInput {
+    color: rgb(255, 255, 255);
+    font-weight: 400;
+    font-size: 15px;
+}
+
+#arquivoInput::file-selector-button {
+    color: #515b92;
+    font-weight: 600;
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+    padding: 8px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+#dados {
+    font-weight: 400;
+}
+
+#download {
+    color: #515b92;
+    font-weight: 600;
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+    padding: 8px;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+#download:hover {
+    text-decoration:underline; 
+}
+
+#btnUpload:hover, label:hover {
+    background-color: rgb(221, 234, 255);      
+}
+
+header {
+    background-color: #515b92;
+}
+
+footer {
+    background-color: #515b92;
+    margin: auto;
+    bottom: 0;
+}
