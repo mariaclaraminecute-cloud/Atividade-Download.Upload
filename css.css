@@ -127,13 +127,3 @@ h2 {
 #btnUpload:hover, label:hover {
     background-color: rgb(221, 234, 255);      
 }
-
-header {
-    background-color: #515b92;
-}
-
-footer {
-    background-color: #515b92;
-    margin: auto;
-    bottom: 0;
-}
